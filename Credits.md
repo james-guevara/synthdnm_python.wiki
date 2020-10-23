@@ -8,4 +8,4 @@
 
 # Acknowledgements:
 * Jonathan Sebat
-    * Sebat Lab http://sebatlab.ucsd.edu/ 
+    * Sebat Lab (http://sebatlab.ucsd.edu/)
