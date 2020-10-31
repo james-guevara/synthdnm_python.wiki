@@ -1,4 +1,4 @@
-# User Guide
+# SynthDNM User Guide
 
 ## Introduction 
 
